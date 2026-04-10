@@ -1,4 +1,4 @@
-package com.alejandromax.primeraPractica.config;
+package com.humbertoperez.biografiasecurity.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

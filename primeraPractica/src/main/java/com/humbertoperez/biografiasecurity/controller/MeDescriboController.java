@@ -1,4 +1,4 @@
-package com.alejandromax.primeraPractica.controller;
+package com.humbertoperez.biografiasecurity.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -25,8 +25,9 @@ public class MeDescriboController {
                 + "a trabajar. "
                 + "Mi gran aspiración es trabajar en lugar muy "
                 + "importante. "
-                + " "
-                + " ";
+                + "Mi sueño es ser un Gran Programador. "
+                + "Y también aportar en mi casa con el furto de mi "
+                + "trabajo";
 
         model.addAttribute("nombre", nombre);
         model.addAttribute("descripcion", descripcion);

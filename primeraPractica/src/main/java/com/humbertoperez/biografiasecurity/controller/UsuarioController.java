@@ -1,4 +1,4 @@
-package com.alejandromax.primeraPractica.controller;
+package com.humbertoperez.biografiasecurity.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
