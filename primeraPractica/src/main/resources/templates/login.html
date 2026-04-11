@@ -27,8 +27,9 @@
                 </div>
 
                 <button type="submit" class="boton">Ingresar</button>
-                <p>
-                    ¿No tienes cuenta? <a class="boton" th:href="@{/registro}"></a>
+                <p class="link">
+                    ¿No tienes cuenta?
+                    <a th:href="@{/register}">Registrarse</a>
                 </p>
             </form>
         </div>
@@ -143,27 +144,44 @@
     }
 
     .boton {
-        width: 100%;
-        padding: 14px 20px;
-        border: none;
-        border-radius: 14px;
-        background: linear-gradient(135deg, #2563eb, #0ea5e9);
-        color: white;
-        font-size: 16px;
-        font-weight: bold;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
-    }
+    padding: 14px 20px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+    margin-top: 10px;
+}
 
-    .boton:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 14px 24px rgba(37, 99, 235, 0.35);
-    }
+.boton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 24px rgba(37, 99, 235, 0.35);
+}
 
-    .boton:active {
-        transform: scale(0.98);
-    }
+.boton:active {
+    transform: scale(0.98);
+}
+
+    .link {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
 
     @media (max-width: 480px) {
         .tarjeta {

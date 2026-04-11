@@ -36,19 +36,22 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception{
         http
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/login").permitAll()
+                        .requestMatchers("/register","/login", "/error", "/", "/favicon.ico").permitAll()
                 .anyRequest().authenticated()
         )
 
         .formLogin(form -> form
                 .loginPage("/login")
                 .defaultSuccessUrl("/home", true)
+                .permitAll()
         )
 
         .logout(logout -> logout
                         .logoutSuccessUrl("/login?logout")
                         .permitAll()
-                );
+                )
+
+                .csrf(csrf -> csrf.disable());
 
         return http.build();
     }

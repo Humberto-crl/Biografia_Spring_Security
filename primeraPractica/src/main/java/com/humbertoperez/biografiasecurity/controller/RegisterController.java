@@ -13,7 +13,7 @@ public class RegisterController {
     @GetMapping("/register")
     public String mostrarFormulario(Model model) {
         model.addAttribute("usuario", new Usuario());
-        return "redirect:/login";
+        return "register";
     }
 
     @PostMapping("/register")
@@ -25,6 +25,6 @@ public class RegisterController {
 
         model.addAttribute("mensaje", "Registro Existoso!");
 
-        return "register";
+        return "redirect:/login";
     }
 }
